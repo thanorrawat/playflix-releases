@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1796282147153,
+  "generatedAt": 1796371829512,
   "entries": 50000,
   "sources": [
     {
@@ -12,7 +12,7 @@
     }
   ],
   "unreadable": {
-    "count": 848,
+    "count": 847,
     "folders": [
       {
         "name": "New.M1(moviesdoofree)",
@@ -109,10 +109,6 @@
       {
         "name": "Ghana vs Panama 90+",
         "url": "https:\/\/wzrlxfli3szhgr0.globalmarketreport.cfd\/v6fFCYwKKgyg\/hls3\/01\/14565\/7rc2r7v7v7f6_o\/index-v1-a1.txt"
-      },
-      {
-        "name": "Predator Badlands (2025) พรีเดเตอร์ แดนเถื่อน ซูม",
-        "url": "https:\/\/watch.asiaplayer.cc\/m3u8\/4\/dba84d00c3a33df9f3bfb902940249ca\/master.txt?s=1&cache=1"
       },
       {
         "name": "ALL ENTERTRAINMENT 2",
@@ -813,20 +809,24 @@
       {
         "name": "ลึกลับซ่อนเงื่อน",
         "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/dooseries4k_ลึกลับซ่อนเงื่อน.w3u"
+      },
+      {
+        "name": "ระทึกขวัญ",
+        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/dooseries4k_ระทึกขวัญ.w3u"
       }
     ]
   },
-  "playable": 21557,
+  "playable": 21563,
   "folders": 2485,
   "rows": 11,
   "files": {
     "home.json": {
       "bytes": 182279,
-      "sha256": "8de136c9e7c704d66ba9477a513856306c29a7a9110fdebf638e4fcf914e32df"
+      "sha256": "5fe80e8287d823d721093767822acbbe63bf1fe3bd5ec33e6c913b4ee1454bfc"
     },
     "index.tsv.gz": {
-      "bytes": 3725114,
-      "sha256": "37e8bb33c908ea01772699b945f4a881af4770699cf08a76255fcd0fc541e80e"
+      "bytes": 3725511,
+      "sha256": "4eb0261534f754d8123509fdcb5f20b94f560ee4705c395829ffb22e281060a7"
     }
   }
 }
