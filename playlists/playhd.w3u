@@ -6,6 +6,1176 @@
       "name": "Play-HD หนังใหม่",
       "stations": [
         {
+          "name": "Jarhead จาร์เฮด พลระห่ำ สงครามนรก ภาค 2 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Jarhead-จาร-เฮด-พลระห-ำ-สงครามนรก-ภาค-2-2026-9f2a86.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Jarhead-2-Field-of-Fire-2014-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Jarhead จาร์เฮด พลระห่ำ สงครามนรก ภาค 1 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Jarhead-จาร-เฮด-พลระห-ำ-สงครามนรก-ภาค-1-2026-9fcaee.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Jarhead-2005-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Spectre องค์กรลับดับพยัคฆ์ร้าย (2015) (James Bond 007 ภาค 24) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Spectre-องค-กรล-บด-บพย-คฆ-ร-าย-2015-James-Bond-007-ภาค-24-20-cd8875.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Spectre_2015_th_1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Skyfall พลิกรหัสพิฆาตพยัคฆ์ร้าย 007 (2012) (James Bond 007 ภาค 23) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Skyfall-พล-กรห-สพ-ฆาตพย-คฆ-ร-าย-007-2012-James-Bond-007-ภาค--37732c.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Skyfall-2012-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "James Bond 007 ภาค 22 Quantum of Solace 007 พยัคฆ์ร้ายทวงแค้นระห่ำโลก (2008) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Quantum-of-Solace-007-พย-คฆ-ร-ายทวงแค-นระห-ำโลก-2008-James-B-dd041b.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Quantum-of-Solace-2008-22.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Casino Royale 007 พยัคฆ์ร้ายเดิมพันระห่ำโลก (2006) (James Bond 007 ภาค 21) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Casino-Royale-007-พย-คฆ-ร-ายเด-มพ-นระห-ำโลก-2006-James-Bond--466041.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Casino-Royale-2006-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Die Another Day ดาย อนัทเธอร์ เดย์ 007 พยัคฆ์ร้ายท้ามรณะ (2002) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Die-Another-Day-ดาย-อน-ทเธอร-เดย-007-พย-คฆ-ร-ายท-ามรณะ-2002--b5d88e.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Die-Another-Day-2002-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The World Is Not Enough 007 พยัคฆ์ร้ายดับแผนครองโลก (1999) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-The-World-Is-Not-Enough-007-พย-คฆ-ร-ายด-บแผนครองโลก-1999-202-607bf3.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/The-World-Is-Not-Enough-1999-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Tomorrow Never Dies 007 พยัคฆ์ร้ายไม่มีวันตาย (1997) (James Bond 007 ภาค 18) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Tomorrow-Never-Dies-007-พย-คฆ-ร-ายไม-ม-ว-นตาย-1997-James-Bon-543cd9.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Tomorrow-Never-Dies-1997-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "James Bond 007 ภาค 17 GoldenEye พยัคฆ์ร้าย 007 รหัสลับทลายโลก (1995) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-GoldenEye-พย-คฆ-ร-าย-007-รห-สล-บทลายโลก-1995-James-Bond-007--a78224.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/GoldenEye-1995-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "James Bond 007 ภาค 16 Licence to Kill 007 รหัสสังหาร (1989) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Licence-to-Kill-007-รห-สส-งหาร-1989-James-Bond-007-ภาค-16-20-6f50a7.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Licence-to-Kill-1989-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "James Bond 007 ภาค 15 The Living Daylights 007 พยัคฆ์สะบัดลาย (1987) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-The-Living-Daylights-007-พย-คฆ-สะบ-ดลาย-1987-James-Bond-007--b17dda.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/The-Living-Daylights-1987-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "James Bond 007 ภาค 3 Goldfinger จอมมฤตยู 007 (1964) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Goldfinger-จอมมฤตย-007-1964-James-Bond-007-ภาค-3-2026-5e410b.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Goldfinger-1964-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "James Bond 007 ภาค 2 From Russia with Love เพชฌฆาต (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-From-Russia-with-Love-เพชฌฆาต-007-1963-James-Bond-007-ภาค-2--697ea5.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/From-Russia-with-Love-1963-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "James Bond 007 ภาค 1 Dr.No พยัคฆ์ร้าย 007 (1962)",
+          "image": "https://play-hd.com/images/movie/sv-Dr-No-พย-คฆ-ร-าย-007-1962-James-Bond-007-ภาค-1-2026-b794d3.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Dr-No-1962-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Bamboo House of Dolls พยาบาลสาวแหกค่ายนรก",
+          "image": "https://play-hd.com/images/movie/sv-The-Bamboo-House-of-Dolls-พยาบาลสาวแหกค-ายนรก-2026-661c06.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/The_Bamboo_House_of_Dolls_1973_TH_1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Down a Dark Hall โรงเรียนปีศาจ",
+          "image": "https://play-hd.com/images/movie/sv-Down-a-Dark-Hall-โรงเร-ยนป-ศาจ-Inter-Movie-204985.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Down-a-Dark-Hall-2018-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Paddleton ( แพดเดลตัน )",
+          "image": "https://play-hd.com/images/movie/sv-Paddleton-แพดเด-2026-29cb07.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-11/Paddleton.2019.1080p.sub.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Rango แรงโก้ ฮีโร่ทะเลทราย ( Rango แรงโก้ ฮีโร่ทะเลทราย )",
+          "image": "https://play-hd.com/images/movie/sv-Rango-แรงโก-ฮ-โร-ทะเลทราย-Rango-แรงโก-ฮ-โร-ทะเลทราย-2026-a5fa0a.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/Rango_2011_TH_1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "RoboCop โรโบค็อป (2014)",
+          "image": "https://play-hd.com/images/movie/sv-RoboCop-โรโบค-อป-2014-Action-767200.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/Robocop.2014.f.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "RoboCop โรโบค็อป ภาค 3 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-RoboCop-โรโบค-อป-ภาค-3-2026-96c8ed.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/RoboCop-3-1993-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "RoboCop โรโบค็อป ภาค 2 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-RoboCop-โรโบค-อป-ภาค-2-2026-9bc5e8.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/RoboCop-2-1990-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "RoboCop โรโบค็อป ภาค 1 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-RoboCop-โรโบค-อป-ภาค-1-2026-23113c.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/RoboCop-1987-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Green Book กรีนบุ๊ค",
+          "image": "https://play-hd.com/images/movie/sv-Green-Book-กร-นบ-ค-2026-6505eb.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/Green-Book-2018-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "My Sassy Girl ยัยตัวร้ายกับนายเจี๋ยมเจี้ยม",
+          "image": "https://play-hd.com/images/movie/sv-My-Sassy-Girl-ย-ยต-วร-ายก-บนายเจ-ยมเจ-ยม-Comedy-55ec54.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/my_sassy_girl_2001_th_720p_fw.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Message ถอดรหัสล่า ฆ่าไม่เลี้ยง",
+          "image": "https://play-hd.com/images/movie/sv-The-Message-ถอดรห-สล-า-ฆ-าไม-เล-ยง-2026-18bc3b.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/The-Message-2009-TH-720p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Monster's Ball แดนรักนักโทษประหาร",
+          "image": "https://play-hd.com/images/movie/sv-Monsters-Ball-แดนร-กน-กโทษประหาร-2001-2026-940ce8.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Monster-s-Ball-2001-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Sleepwalkers ดูดชีพสายพันธุ์สุดท้าย",
+          "image": "https://play-hd.com/images/movie/sv-Sleepwalkers-ด-ดช-พสายพ-นธ-ส-ดท-าย-2026-27e037.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Sleepwalkers-1992-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Walk the Line อ้อมกอดรักก้องโลก",
+          "image": "https://play-hd.com/images/movie/sv-Walk-the-Line-อ-อมกอดร-กก-องโลก-2026-b5cd35.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/Walk-the-Line-2005-EN-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "From Paris with Love คู่ระห่ำ ฝรั่งแสบ (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-From-Paris-With-Love-2010-ค-ระห-ำ-ฝร-งแสบ-2010-2026-e30ae0.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/From-Paris-with-Love-2010-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Forest ป่าสูบวิญญาณ (2016)",
+          "image": "https://play-hd.com/images/movie/sv-The-Forest-ป-าส-บว-ญญาณ-2016-Inter-Movie-410281.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/The-Forest-2016-EN-1080p-NF.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Freerunner เกรียน ซัด ฟัด",
+          "image": "https://play-hd.com/images/movie/sv-Freerunner-เกร-ยน-ซ-ด-ฟ-ด-2026-794d59.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Freerunner-2011-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Dragon Ball Super Broly ดราก้อนบอล ซูเปอร์ โบรลี่",
+          "image": "https://play-hd.com/images/movie/sv-Dragon-Ball-Super-Broly-ดราก-อนบอล-ซ-เปอร-โบรล-Animation-c5d3a1.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-5/Dragon_Ball_Super_Broly_2018.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Insidious Chapter 2 วิญญาณยังตามติด ภาค 2 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Insidious-Chapter-2-ว-ญญาณย-งตามต-ด-ภาค-2-Inter-Movie-dde9a6.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-8/Insidious.Chapter.2.2013.Bluray.1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Aliens vs Predator 2 (2007) สงครามฝูงเอเลียน ปะทะ พรีเดเตอร์ 2",
+          "image": "https://play-hd.com/images/movie/sv-Aliens-vs-Predator-2-2007-สงครามฝ-งเอเล-ยน-ปะทะ-พร-เดเตอร-2--705cc7.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-4/Alien vs Predator 3 1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "AVP: Alien vs. Predator เอเลี่ยน ปะทะ พรีเดเตอร์ สงครามชิงเจ้ามฤตยู (พากย์ไทย)",
+          "image": "https://play-hd.com/images/movie/sv-AVP-Alien-vs-Predator-เอเล-ยน-ปะทะ-พร-เดเตอร-สงครามช-งเจ-ามฤ-784e1f.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-10/Alien-vs-Predator-2004-TH-EN-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "AVP: Alien vs. Predator เอเลี่ยน ปะทะ พรีเดเตอร์ สงครามชิงเจ้ามฤตยู (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-AVP-Alien-vs-Predator-เอเล-ยน-ปะทะ-พร-เดเตอร-สงครามช-งเจ-ามฤ-784e1f.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/3-ssd/movie/store-34/Alien.vs.Predator.2004.264.sound.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Bourne Legacy พลิกแผนล่ายอดจารชน (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-The-Bourne-Legacy-พล-กแผนล-ายอดจารชน-Action-024eb3.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/The-Bourne-Legacy-2012-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Bourne Ultimatum ปิดเกมล่าจารชน คนอันตราย (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-The-Bourne-Ultimatum-ป-ดเกมล-าจารชน-คนอ-นตราย-Action-d05dea.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/The-Bourne-Ultimatum-2007-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Bourne Supremacy สุดยอดเกมล่าจารชน (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-The-Bourne-Supremacy-ส-ดยอดเกมล-าจารชน-Action-9c9cfa.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/The-Bourne-Supremacy-2004-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Bourne Identity ล่าจารชน ยอดคนอันตราย (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-The-Bourne-Identity-ล-าจารชน-ยอดคนอ-นตราย-Action-7e70ab.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/The-Bourne-Identity-2002-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Photographer of Mauthausen ช่างภาพค่ายนรก",
+          "image": "https://play-hd.com/images/movie/sv-The-Photographer-of-Mauthausen-ช-างภาพค-ายนรก-2026-6bd7af.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-19/The-Photographer-of-Mauthausen-2018-EN-1080p-NF.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Chronicles of Narnia อภินิหารตำนานแห่งนาร์เนีย ภาค 3",
+          "image": "https://play-hd.com/images/movie/sv-The-Chronicles-of-Narnia-อภ-น-หารตำนานแห-งนาร-เน-ย-ภาค-3-202-7d80fa.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-12/The-Chronicles-of-Narnia-The-Voyage-of-the-Dawn-Treader-2010-Bluray-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Chronicles of Narnia อภินิหารตำนานแห่งนาร์เนีย ภาค 1",
+          "image": "https://play-hd.com/images/movie/sv-The-Chronicles-of-Narnia-อภ-น-หารตำนานแห-งนาร-เน-ย-ภาค-1-202-c22ad4.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-12/The-Chronicles-of-Narnia-The-Lion-the-Witch-and-the-Wardrobe-2005-Bluray-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Jason Bourne เจสัน บอร์น ยอดจารชนคนอันตราย (2016) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Jason-Bourne-เจส-น-บอร-น-ยอดจารชนคนอ-นตราย-2016-2026-a2c6e6.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-19/Jason-Bourne-2016-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Insurgent คนกบฎโลก (2015) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Insurgent-คนกบฎโลก-2015-2026-ade210.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-19/Insurgent-(2015)-th-1080p-fw.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Quake มหาวิบัติวันถล่มโลก (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-The-Quake-มหาว-บ-ต-ว-นถล-มโลก-2026-2577bf.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-17/The_Quake_2018_TH_1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Escape from the Planet of the Apes หนีนรกพิภพวานร (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Escape-from-the-Planet-of-the-Apes-หน-นรกพ-ภพวานร-2026-739b98.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/Escape-from-the-Planet-of-the-Apes-1971-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Beneath the Planet of the Apes ผจญภัยพิภพวานร",
+          "image": "https://play-hd.com/images/movie/sv-Beneath-the-Planet-of-the-Apes-ผจญภ-ยพ-ภพวานร-2026-e101ab.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/Beneath-the-Planet-of-the-Apes-1970-en-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Planet of the Apes บุกพิภพมนุษย์วานร (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Planet-of-the-Apes-บ-กพ-ภพมน-ษย-วานร-2026-b60b69.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/Planet-of-the-Apes-1968-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Atlas Shrugged อัจฉริยะรถด่วนล้ำโลก ภาค 3 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Atlas-Shrugged-อ-จฉร-ยะรถด-วนล-ำโลก-ภาค-3-2026-bd9c7e.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/Atlas_Shrugged_P_3_2014_th_1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Atlas Shrugged อัจฉริยะรถด่วนล้ำโลก ภาค 2 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Atlas-Shrugged-อ-จฉร-ยะรถด-วนล-ำโลก-ภาค-2-2026-ca7a49.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/Atlas_Shrugged_P_2_2012_th_1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Atlas Shrugged อัจฉริยะรถด่วนล้ำโลก ภาค 1 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Atlas-Shrugged-อ-จฉร-ยะรถด-วนล-ำโลก-ภาค-1-2026-be925f.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/Atlas_Shrugged_P_1_2011_th_1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Fright Night 2 คืนนี้ผีมาตามนัด 2 ดุฝังเขี้ยว",
+          "image": "https://play-hd.com/images/movie/sv-Fright-Night-2-ค-นน-ผ-มาตามน-ด-2-ด-ฝ-งเข-ยว-Inter-Movie-8c0f77.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/Fright-Night-2-2013-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Fright Night คืนนี้ผีมาตามนัด",
+          "image": "https://play-hd.com/images/movie/sv-Fright-Night-ค-นน-ผ-มาตามน-ด-Inter-Movie-d85049.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/Fright-Night-2011-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Cube Zero กำเนิดลูกบาศก์มรณะ (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Cube-Zero-กำเน-ดล-กบาศก-มรณะ-2026-0ef81c.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-11/Cube-Zero-2004-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Cube2: Hypercube ไฮเปอร์คิวบ์ มิติซ่อนนรก (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Cube2-Hypercube-ไฮเปอร-ค-วบ-ม-ต-ซ-อนนรก-2026-9b76e4.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Cube-2-Hypercube-2002-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Cube ลูกบาศก์มรณะ",
+          "image": "https://play-hd.com/images/movie/sv-Cube-ล-กบาศก-มรณะ-2026-588572.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Cube-1997-EN-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Dr. Dolittle 3 ด็อกเตอร์ดูลิตเติ้ล 3 ทายาทจ้อมหัศจรรย์",
+          "image": "https://play-hd.com/images/movie/sv-Dr-Dolittle-3-ด-อกเตอร-ด-ล-ตเต-ล-3-ทายาทจ-อมห-ศจรรย-2026-14d193.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Dr-Dolittle-3-2006-TH-480p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Wild Things 4 Foursome ( เกมซ่อนกล 4 )",
+          "image": "https://play-hd.com/images/movie/sv-Wild-Things-4-Foursome-เกมซ-อนกล-4-R-fa7182.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Wild-Things-Foursome-2010-TH-480p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Wild Things 3 Diamonds in the Rough ( เกมซ่อนกล 3 ) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Wild-Things-3-Diamonds-in-the-Rough-เกมซ-อนกล-3-R-c5670e.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Wild-Things-Diamonds-in-the-Rough-2005-TH-480p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Wild Things 2 เกมซ่อนกล 2",
+          "image": "https://play-hd.com/images/movie/sv-Wild-Things-2-เกมซ-อนกล-2-R-fa9811.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Wild-Things-2-2004-TH-720p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Wild Things 1 เกมซ่อนกล 1 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Wild-Things-1-เกมซ-อนกล-1-R-bda7a7.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Wild-Things-1998-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Star Trek Beyond (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Star-Trek-Beyond-2026-4a33f6.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Star-Trek-Beyond-2016-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Star Trek Into Darkness (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Star-Trek-Into-Darkness-2026-6166d4.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Star-Trek-Into-Darkness-2013-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Star Trek (2009) สตาร์ เทรค สงครามพิฆาตจักรวาล (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Star-Trek-2009-สตาร-เทรค-สงครามพ-ฆาตจ-กรวาล-2026-75e41e.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Star-Trek-2009-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Hitman: Agent 47 ฮิทแมน: สายลับ 47 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Hitman-Agent-47-ฮ-ทแมน-สายล-บ-47-2026-4e7a94.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Hitman-Agent-47-(2015)-th-1080p-fw.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Hitman โคตรเพชฌฆาต 47",
+          "image": "https://play-hd.com/images/movie/sv-Hitman-โคตรเพชฌฆาต-47-2026-8c3f0a.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Hitman_2007_TH_1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Underworld 5 Blood Wars (2016) มหาสงครามล้างพันธุ์อสูร (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Underworld-5-Blood-Wars-2016-มหาสงครามล-างพ-นธ-อส-ร-2026-da9573.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Underworld-Blood-Wars-2016-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Underworld: Awakening สงครามโค่นพันธุ์อสูร 4: กำเนิดใหม่ราชินีแวมไพร์ (ภาค 4) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Underworld-Awakening-สงครามโค-นพ-นธ-อส-ร-4-กำเน-ดใหม-ราช-น-แ-6b4344.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Underworld-Awakening-2012-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Underworld: Rise of the Lycans สงครามโค่นพันธุ์อสูร: ปลดแอกจอมทัพอสูร (ภาค 3) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Underworld-Rise-of-the-Lycans-สงครามโค-นพ-นธ-อส-ร-ปลดแอกจอมท-0fca32.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Underworld-Rise-of-the-Lycans-2009-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Underworld 2 Evolution (2006) อีโวลูชั่น (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Underworld-2-Evolution-2006-อ-โวล-ช-น-2026-7c270b.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Underworld-Evolution-2006-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Underworld สงครามโค่นพันธุ์อสูร (ภาค 1) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Underworld-สงครามโค-นพ-นธ-อส-ร-ภาค-1-2026-7e92e7.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Underworld-2003-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Iron man 3 มหาประลัยคนเกราะเหล็ก 3",
+          "image": "https://play-hd.com/images/movie/sv-Iron-man-3-มหาประล-ยคนเกราะเหล-ก-3-Inter-Movie-d3d144.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-19/Iron-Man-3-2013-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Iron Man 2 มหาประลัยคนเกราะเหล็ก 2",
+          "image": "https://play-hd.com/images/movie/sv-Iron-Man-2-มหาประล-ยคนเกราะเหล-ก-2-Inter-Movie-c1e74d.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-5/IRON_MAN_2_2010.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Iron Man 1 มหาประลัยคนเกราะเหล็ก",
+          "image": "https://play-hd.com/images/movie/sv-Iron-Man-1-มหาประล-ยคนเกราะเหล-ก-Inter-Movie-c89a1a.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-5/IRON_MAN_2008.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The End หลบซอมบี้คลั่ง",
+          "image": "https://play-hd.com/images/movie/sv-The-End-หลบซอมบ-คล-ง-Inter-Movie-6c66c3.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/The-End-2017-EN-1080p-T.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Will วิล เจ้าหนูหัวใจหงส์แดง (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Will-ว-ล-เจ-าหน-ห-วใจหงส-แดง-2026-b9930d.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-19/Will-2011-TH-720p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Batteries not included อภินิหารซอย 8 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Batteries-not-included-อภ-น-หารซอย-8-2026-32e8a4.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/atteries-Not-Included-1987-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Ruby Sparks เขียนเธอให้เจอผม (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Ruby-Sparks-เข-ยนเธอให-เจอผม-2026-761a6a.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Ruby-Sparks-2012-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "A DOG’S PURPOSE (2017) หมา เป้าหมาย และเด็กชายของผม",
+          "image": "https://play-hd.com/images/movie/sv-A-DOG-S-PURPOSE-2017-หมา-เป-าหมาย-และเด-กชายของผม-2026-e6a07a.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/A-Dog-s-Purpose-2017-EN-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Skulls III องค์กรลับกระโหลกเหล็ก 3 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-The-Skulls-III-องค-กรล-บกระโหลกเหล-ก-3-2026-e22228.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/The-Skulls-3-2004-TH-480p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Skulls II องค์กรลับกระโหลก 2 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-The-Skulls-II-องค-กรล-บกระโหลก-2-2026-030ce0.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-11/The-Skulls-2-2002-TH-480p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Into The Blue 2 The Reef (2009) ดิ่งลึก ฉกมฤตยู",
+          "image": "https://play-hd.com/images/movie/sv-Into-The-Blue-2-The-Reef-2009-ด-งล-ก-ฉกมฤตย-2026-539ce7.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-11/Into.The.Blue.2.The.Reef.2010.1080p.264.thai.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Human Flow ฮิวแมน โฟลว์ (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Human-Flow-ฮ-วแมน-โฟลว-2026-81b61c.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-11/Human-Flow-2017-Bluray-1080p-DTS.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Oblivion อุบัติการณ์โลกลืม",
+          "image": "https://play-hd.com/images/movie/sv-Oblivion-อ-บ-ต-การณ-โลกล-ม-2013-Inter-Movie-e36429.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-1/Oblivion 2013.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Secret Window หน้าต่างหลอน อำมหิต (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Secret-Window-หน-าต-างหลอน-อำมห-ต-2026-fb8dc6.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Secret-Window-2004-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Sugarland Express อีสาวบ้าเลือด",
+          "image": "https://play-hd.com/images/movie/sv-The-Sugarland-Express-อ-สาวบ-าเล-อด-2026-e61320.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Sugarland-Express-1974-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "On my Skin รอยแผลแห่งความยุติธรรม (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-On-my-Skin-รอยแผลแห-งความย-ต-ธรรม-Netflix-Movie-9e6523.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie2/store-21/On.My.Skin.2018.1080p.SUB-NF.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Help คุณนายตัวดี สาวใช้ตัวดำ",
+          "image": "https://play-hd.com/images/movie/sv-The-Help-ค-ณนายต-วด-สาวใช-ต-วดำ-2011-2026-33ffc6.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/vod/movie/store-10/The-Help-2011-Bluray-1080p-DTS.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "303 Fear Faith Revenge 303 กลัว/กล้า/อาฆาต",
+          "image": "https://play-hd.com/images/movie/sv-303-Fear-Faith-Revenge-303-กล-วกล-าอาฆาต-2026-de686f.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/303_Klua_Kla_Akhat_1998_TH_1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Bandidas บุษบามหาโจร (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Bandidas-บ-ษบามหาโจร-Inter-Movie-79461c.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/vod/movie/store-10/Bandidas-2006-Bluray-1080p-DTS.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Sunshine  ยุทธการสยบพระอาทิตย์",
+          "image": "https://play-hd.com/images/movie/sv-Sunshine-ย-ทธการสยบพระอาท-ตย-Inter-Movie-f97245.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/vod/movie/store-10/Sunshine-2007-Bluray-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Jacket ขังสยอง ห้องหลอนดับจิต",
+          "image": "https://play-hd.com/images/movie/sv-The-Jacket-ข-งสยอง-ห-องหลอนด-บจ-ต-Inter-Movie-c06304.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/vod/movie/store-10/The-Jacket-2005-Bluray-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Standoff at Sparrow Creek เผชิญหน้า ล่าอำมหิต",
+          "image": "https://play-hd.com/images/movie/sv-The-Standoff-at-Sparrow-Creek-เผช-ญหน-า-ล-าอำมห-ต-2026-d8cc27.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-11/The_Standoff_at_Sparrow_Creek_2018_US_ThaiSubOnly_720_Sub.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "High Tension สับ สับ สับ",
+          "image": "https://play-hd.com/images/movie/sv-High-Tension-ส-บ-ส-บ-ส-บ-2026-983117.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/High-Tension-2003-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Ned Kelly เน็ด เคลลี่ วีรบุรุษแดนเถื่อน",
+          "image": "https://play-hd.com/images/movie/sv-Ned-Kelly-เน-ด-เคลล-ว-รบ-ร-ษแดนเถ-อน-2026-198012.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Ned-Kelly-2003-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "My Sweet Orange Tree ต้นส้มแสนรัก",
+          "image": "https://play-hd.com/images/movie/sv-My-Sweet-Orange-Tree-ต-นส-มแสนร-ก-2026-b717df.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/My-Sweet-Orange-Tree-2012-TH-480p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Super 9 ซูเปอร์ไนน์ อัจฉริยะพลิกโลก",
+          "image": "https://play-hd.com/images/movie/sv-Super-9-ซ-เปอร-ไนน-อ-จฉร-ยะพล-กโลก-2026-cdb522.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/9-2009-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Dragonheart 4 Battle for the Heartfire ดราก้อนฮาร์ท 4 มหาสงครามมังกรไฟ (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Dragonheart-4-Battle-for-the-Heartfire-ดราก-อนฮาร-ท-4-มหาสงค-021061.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Dragonheart-Battle-for-the-Heartfire-2017-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Dante's Peak ธรณีไฟนรกถล่มโลก (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Dantes-Peak-ธรณ-ไฟนรกถล-มโลก-2026-43faf5.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/dante_s_peak_1997_th_1080p_fw.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Earthquake วันโลกแตก (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Earthquake-ว-นโลกแตก-2026-f392bd.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Earthquake-1974-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Winters Bone เธอผู้ไม่แพ้ (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Winters-Bone-เธอผ-ไม-แพ-Winters-Bone-เธอผ-ไม-แพ-2026-2432d5.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/winters-bone-th-en-1080p-fwtv.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Kung Fu Tootsie ตั๊ดสู้ฟุด",
+          "image": "https://play-hd.com/images/movie/sv-Kung-Fu-Tootsie-ต-ดส-ฟ-ด-2026-047b9c.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/kung-fu-tootsie-th-1080p-fwtv.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "CHIPS ชิปส์ ฉลามบก (พากย์ไทย)",
+          "image": "https://play-hd.com/images/movie/sv-CHIPS-ช-ปส-ฉลามบก-Asia-Movie-cdbc83.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-5/Chips2017.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "CHIPS ชิปส์ ฉลามบก (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-CHIPS-ช-ปส-ฉลามบก-Asia-Movie-cdbc83.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/3-ssd/movie/store-31/Chips.2017.1080p.BDRip.SUBTH.BD-4K.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Pickpockets เรียนลัก รู้หลอก",
+          "image": "https://play-hd.com/images/movie/sv-Pickpockets-เร-Inter-Movie-f94f3c.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-5/Pickpockets_2018_CO_ThaiSubOnly_720_Sub.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "iBoy ไอ บอย",
+          "image": "https://play-hd.com/images/movie/sv-iBoy-ไอ-บอย-Inter-Movie-455e9c.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-5/Iboy_2017_UK_ThaiSubOnly_720_Sub.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Gandhi คานธี",
+          "image": "https://play-hd.com/images/movie/sv-Gandhi-1982-Gandhi-1982-คานธ-2026-4d601e.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Gandhi-1982-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Sudden Death ตัดเส้นตายท้านรก (1995) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Sudden-Death-ต-ดเส-นตายท-านรก-1995-2026-46fe2c.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Sudden-Death-1995-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Touch of Evil ทัช ออฟ อีวิล",
+          "image": "https://play-hd.com/images/movie/sv-Touch-of-Evil-ท-ช-ออฟ-อ-ว-ล-2026-0d78f1.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Touch-of-Evil-1958-EN-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Alita Battle Angel อลิตา แบทเทิล แองเจิ้ล",
+          "image": "https://play-hd.com/images/movie/sv-Alita-Battle-Angel-อล-ตา-แบทเท-ล-แองเจ-ล-Inter-Movie-c3ca4b.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-7/Alita_Battle_Angel_2019_US_ZEZA_720.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Helios ล่าคมถล่มเมือง (2015) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Helios-2016-เฮล-ออส-ซ-วอน-2016-2026-429045.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Helios-2015-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Malicious ไม่ไปผุด ไม่ไปเกิด (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Malicious-ไม-ไปผ-ด-ไม-ไปเก-ด-2026-bf56d2.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Malicious-2018-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Lego Movie 2 The Second Part เดอะ เลโก้ มูฟวี่ 2",
+          "image": "https://play-hd.com/images/movie/sv-The-Lego-Movie-Animation-542982.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-5/The_Lego_Movie_2_The_Second_Part_2019_US_720_Sub.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Kung Fu Instructor (Jiao tou) ฤทธิ์แค้นเจ้ากระบองทอง (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-The-Kung-Fu-Instructor-Jiao-tou-ฤทธ-แค-นเจ-ากระบองทอง-2026-a0755f.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/The-Kung-Fu-Instructor-1979-TH-480p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Pretty Baby เด็กสาวแสนสวย",
+          "image": "https://play-hd.com/images/movie/sv-Pretty-Baby-เด-กสาวแสนสวย-R-d61c34.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Pretty-Baby-1978-EN-720p-HDTV.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Murder Party ปาร์ตี้ฆาตกรหลุดโลก",
+          "image": "https://play-hd.com/images/movie/sv-Murder-Party-ปาร-ต-ฆาตกรหล-ดโลก-2026-9cef01.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-19/Murder-Party-2007-EN-1080p-NF.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "200 M.P.H. ( ซิ่งเหยียบทะลุไมล์ ) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-200-MPH-ซ-งเหย-ยบทะล-ไมล-2026-d29389.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/200-M-P-H-2011-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "40 Days And Nights 40 วันมหาพายุกลืนโลก (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-40-Days-And-Nights-40-ว-นมหาพาย-กล-นโลก-Action-3d5a2f.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/40-Days-and-Nights-2012-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Chinese Zodiac วิ่ง ปล้น ฟัด (พากย์ไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Chinese-Zodiac-ว-ง-ปล-น-ฟ-ด-Asia-Movie-580345.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-19/chinese-zodiac-th-en-1080p-fwtv.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Chinese Zodiac วิ่ง ปล้น ฟัด (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Chinese-Zodiac-ว-ง-ปล-น-ฟ-ด-Asia-Movie-580345.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/3-ssd/movie/store-34/Chinese.Zodiac.2012.720p.264.sound.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Salt สวยสังหาร",
+          "image": "https://play-hd.com/images/movie/sv-Salt-สวยส-งหาร-Inter-Movie-d25d0a.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-5/SALT_2010.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Ken Jeong - You Complete Me, Ho ( เคน จอง - รักเมียที่สุด )",
+          "image": "https://play-hd.com/images/movie/sv-Ken-Jeong-You-Complete-Me-Ho-เคน-จอง-ร-กเม-ยท-ส-ด-2026-853d15.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/vod/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Beach Rats บีช แรทส์",
+          "image": "https://play-hd.com/images/movie/sv-Beach-Rats-บ-ช-แรทส-Drama-b5ae5c.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/Beach-Rats-2017-EN-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Butterfly on a wheel ( เค้นแค้นแผนไถ่กระชากนรก )",
+          "image": "https://play-hd.com/images/movie/sv-Butterfly-on-a-wheel-เค-นแค-นแผนไถ-กระชากนรก-Inter-Movie-b4313f.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/vod/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Halloween 2018",
+          "image": "https://play-hd.com/images/movie/sv-Halloween-2018-Inter-Movie-54ada2.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-8/Halloween.2018.1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Crush เสน่ห์สาวอำมหิต",
+          "image": "https://play-hd.com/images/movie/sv-The-Crush-เสน-ห-สาวอำมห-ต-2026-a454df.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-20/The-Crush-1993-EN-1080p-NF.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Masquerad",
+          "image": "https://play-hd.com/images/movie/sv-Masquerade-Masquerade-2026-b7da70.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/Masquerade-2012-KR-1080p-T.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Jersey Shore Shark Attack ฉลามคลั่งทะเลเลือด",
+          "image": "https://play-hd.com/images/movie/sv-Jersey-Shore-Shark-Attack-2012-2026-1039b3.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/Jersey-Shore-Shark-Attack-2012-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Fatal Attraction เสน่ห์มรณะ",
+          "image": "https://play-hd.com/images/movie/sv-Fatal-Attraction-เสน-ห-มรณะ-2026-957fea.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/Fatal-Attraction-1987-EN-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "แสบสนิท ศิษย์ส่ายหน้า",
+          "image": "https://play-hd.com/images/movie/sv-Noodle-Boxer-2006-แสบสน-ท-ศ-ษย-ส-ายหน-า-2026-a1aacb.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/sab-sanit-sit-saiy-nah-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Knight of Shadows: Between Yin and Yang โคตรพยัคฆ์หยินหยาง",
+          "image": "https://play-hd.com/images/movie/sv-The-Knight-of-Shadows-Between-Yin-and-Yang-โคตรพย-คฆ-หย-นหยา-a01f8a.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-8/Knight.of.Shadows.Between.Yin.and.Yang.2019.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Headhunters 2011",
+          "image": "https://play-hd.com/images/movie/sv-Headhunters-2011-2026-969814.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-11/Headhunters-2011-1080p-DTS.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Hate U Give",
+          "image": "https://play-hd.com/images/movie/sv-The-Hate-U-Give-The-Hate-U-Give-2026-7c6eb8.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-11/The.hate.u.give.2018.1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "District 13: Ultimatum คู่ขบถ คนอันตราย 2 (2009) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-District-13-Ultimatum-ค-ขบถ-คนอ-นตราย-2-2009-2026-822ad0.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-11/Banlieue.13.Ultimatum.2.2009.720p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "District B13 คู่ขบถ คนอันตราย (2004) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-District-B13-ค-ขบถ-คนอ-นตราย-2004-2026-a3a4f4.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-11/District.Banlieue.13.720p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "28 Weeks Later มหาภัยเชื้อนรกถล่มเมือง",
+          "image": "https://play-hd.com/images/movie/sv-28-Weeks-Later-มหาภ-ยเช-อนรกถล-มเม-อง-Inter-Movie-79ad57.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-1/28 Weeks Later 2007.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Amnesiac จำไม่ได้ ตายทั้งเป็น",
+          "image": "https://play-hd.com/images/movie/sv-Amnesiac-จำไม-ได-ตายท-งเป-น-Inter-Movie-ba9cb9.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-2/Amnesiac 2014.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Fallen (1998) ( ฉุดนรกสยองโหด (1998) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Fallen-1998-ฉ-ดนรกสยองโหด-1998-Action-af51a3.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-19/Fallen-1998-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Body of Deceit ปริศนาซ่อนตาย (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Body-of-Deceit-ปร-ศนาซ-อนตาย-2026-33e9f2.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-19/Body-of-Deceit-2015-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Crossing Over สกัดแผนยื้อฉุดนรก (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Crossing-Over-สก-ดแผนย-อฉ-ดนรก-2026-720e9d.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-19/Crossing-Over-2009-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Rebel Intruders (Da sha si fang) ( จอมโหดแค้นคำรณ )  2 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-The-Rebel-Intruders-Da-sha-si-fang-จอมโหดแค-นคำรณ-2-2026-77a5a0.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-19/The-Rebel-Intruders-1980-TH-480p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "spin kick",
+          "image": "https://play-hd.com/images/movie/sv-spin-kick-spin-kick-2026-b2cf94.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-19/Spin-Kick-2004-TH-720p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Requiem for a Dream บทสวดแด่วัน…ที่ฝันสลาย",
+          "image": "https://play-hd.com/images/movie/sv-Requiem-for-a-Dream-บทสวดแด-ว-น-ท-ฝ-นสลาย-2026-2fe95a.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-18/Requiem-for-a-Dream-2000-EN-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Prison on Fire II โหดเดือดระอุ (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Prison-on-Fire-II-โหดเด-อดระอ-Crim-73bcdc.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Prison-on-Fire-II-1991-TH-1080p-1.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Prison on Fire เดือด 2 เดือด (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Prison-on-Fire-Gam-yuk-fung-wan-เด-อด-2-เด-อด-2026-a508e4.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Prison-on-Fire-1987-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Piranha 3DD ปิรันย่า กัดแหลกแหวกทะลุจอ ดับเบิ้ลดุ (พากย์ไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Piranha-3DD-ป-ร-นย-า-ก-ดแหลกแหวกทะล-จอ-ด-บเบ-ลด-Inter-Movie-a49839.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Piranha-3DD-2012-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Piranha 3DD ปิรันย่า กัดแหลกแหวกทะลุจอ ดับเบิ้ลดุ (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Piranha-3DD-ป-ร-นย-า-ก-ดแหลกแหวกทะล-จอ-ด-บเบ-ลด-Inter-Movie-a49839.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/3-ssd/movie/store-31/Piranha.3DD.2012.1080p.264.sound.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Vengeance of an Assassin เร็วทะลุเร็ว",
+          "image": "https://play-hd.com/images/movie/sv-Vengeance-of-an-Assassin-เร-วทะล-เร-ว-2026-c3b82e.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/vengeance_of_an_assassin_2014_th_480p_fw.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "HAUNTED SCHOOL ( โรงเรียนผี (2016)",
+          "image": "https://play-hd.com/images/movie/sv-HAUNTED-SCHOOL-โรงเร-ยนผ-2016-Thai-Movie-1064ab.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-11/Haunted.School.2016.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Replicas พลิกชะตา เร็วกว่านรก",
+          "image": "https://play-hd.com/images/movie/sv-Replicas-พล-กชะตา-เร-วกว-านรก-Inter-Movie-d782b9.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-1/Replicas Movie.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Master Z The Ip Man Legacy ( ยิปมัน ตำนานมาสเตอร์ Z )",
+          "image": "https://play-hd.com/images/movie/sv-Master-Z-The-Ip-Man-Legacy-ย-ปม-น-ตำนานมาสเตอร-Z-2026-d423eb.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/3-ssd/movie/store-27/Master_Z_Ip_Man_Legacy_2018_TH_1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Hurt Locker หน่วยระห่ำ ปลดล็อกระเบิดโลก (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-The-Hurt-Locker-หน-วยระห-ำ-ปลดล-อกระเบ-ดโลก-2026-ebec3f.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-11/The-Hurt-Locker-2008-Bluray-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "widows หม้ายสาวล้างบัญชีหนี้ (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Widows-2018-หม-ายสาวล-างบ-ญช-หน-Crim-112399.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-11/Widows.2018.1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Night of the Assassin ดาบสั้นสะท้านภพ",
+          "image": "https://play-hd.com/images/movie/sv-Night-of-the-Assassin-Ci-ke-lie-zhuan-ดาบส-นสะท-านภพ-2026-7852f8.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Night-of-the-Assassin-1980-TH-480p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Full Contact (Xia dao Gao Fei) ( บอกโลกว่าข้าตายยาก ) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Full-Contact-Xia-dao-Gao-Fei-บอกโลกว-าข-าตายยาก-2026-9159f6.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Full-Contact-1992-TH-480p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Horde (La horde) ฝ่านรก โขยงซอมบี้",
+          "image": "https://play-hd.com/images/movie/sv-The-Horde-La-horde-ฝ-านรก-โขยงซอมบ-Inter-Movie-7ba6d4.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/The-Horde-2009-TH-720p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "211 โคตรตำรวจอันตราย",
+          "image": "https://play-hd.com/images/movie/sv-211-โคตรตำรวจอ-นตราย-Inter-Movie-d918d4.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-5/211_2018.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Thunderheart ธันเดอร์ฮาร์ท หัวใจสายฟ้า",
+          "image": "https://play-hd.com/images/movie/sv-Thunderheart-ธ-นเดอร-ฮาร-ท-ห-วใจสายฟ-า-2026-cc0fd9.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Thunderheart-1992-EN-720p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "John Wick 2 (2017) จอห์น วิค แรงกว่านรก ภาค 2",
+          "image": "https://play-hd.com/images/movie/sv-John-Wick-2-2017-จอห-น-ว-ค-แรงกว-านรก-ภาค-2-Inter-Movie-8a6d68.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-1/John-Wick/John Wick Chapter 2 2017.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Hitcher คนโหด นรกข้างทาง",
+          "image": "https://play-hd.com/images/movie/sv-The-Hitcher-คนโหด-นรกข-างทาง-Inter-Movie-d1305c.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/The-Hitcher-1986-EN-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Two Champions of Shaolin จอมโหดเส้าหลินถล่มบู๊ตึ้ง",
+          "image": "https://play-hd.com/images/movie/sv-Two-Champions-of-Shaolin-จอมโหดเส-าหล-นถล-มบ-ต-ง-2026-a494c9.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Two-Champions-of-Shaolin-1978-TH-480p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Five Element Ninjas จอมโหดไอ้ชาติหินถล่มนินจา (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Five-Element-Ninjas-จอมโหดไอ-ชาต-ห-นถล-มน-นจา-2026-3efc12.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Five-Element-Ninjas-1982-TH-480p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Django จังโก้ (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Django-จ-งโก-2026-76c74d.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Django-1966-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "City on Fire เถื่อนตามดวง (1987) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-City-on-Fire-Lung-foo-fung-wan-เถ-อนตามดวง-1987-2026-b85527.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/City-on-Fire-1987-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Rocky Horror Picture Show มนต์ร็อคขนหัวลุก (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-The-Rocky-Horror-Picture-Show-มนต-ร-อคขนห-วล-ก-2026-1a72ca.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/The-Rocky-Horror-Picture-Show-1975-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Hard Boiled (1992) ทะลักจุดแตก",
+          "image": "https://play-hd.com/images/movie/sv-Hard-Boiled-1992-ทะล-กจ-ดแตก-2026-0bddf3.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Hard-Boiled-1992-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Arizona Colt จ้าวสมิง อริโซน่า (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Arizona-Colt-จ-าวสม-ง-อร-โซน-า-2026-6296c9.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Arizona-Colt-1966-TH-480p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "In Time อินไทม์ ล่าเวลาสุดนรก (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-in-time-ล-าเวลาส-ดนรก-2026-e38709.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/In-Time-2011-th-1080p-fw.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Beastly บีสลีย์ เทพบุตรอสูร",
+          "image": "https://play-hd.com/images/movie/sv-Beastly-เทพบ-ตรอส-ร-2026-6c6578.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Beastly-2011-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Remember Me จากนี้...มี เราตลอดไป",
+          "image": "https://play-hd.com/images/movie/sv-Remember-Me-จากน-ม-เราตลอดไป-2026-8c810c.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-16/Remember-Me-2010-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Cars 4 ล้อซิ่ง ซ่าท้าโลก (2006) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Cars-4-ล-อซ-ง-ซ-าท-าโลก-2006-2026-7359d5.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Cars-2006-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Cars 2 สายลับสี่ล้อ ซิ่งสนั่นโลก (2011) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Cars-2-สายล-บส-ล-อ-ซ-งสน-นโลก-2011-2026-92bda6.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Cars-2-2011-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Cars Toon Mater's Tall Tales คาร์ส ตูน: รวมฮิตวีรกรรมของเมเทอร์ (2008) (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Cars-Toon-Maters-Tall-Tales-คาร-ส-ต-น-รวมฮ-ตว-รกรรมของเมเทอร-3e8651.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Cars-Toon-Mater-s-Tall-Tales-2010-TH-720p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Khan Kluay ก้านกล้วย ภาค 1",
+          "image": "https://play-hd.com/images/movie/sv-Khan-Kluay-ก-านกล-วย-ภาค-1-2026-27f370.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/khan-kluay-1-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Khan Kluay ก้านกล้วย ภาค 2",
+          "image": "https://play-hd.com/images/movie/sv-Khan-Kluay-ก-านกล-วย-ภาค-2-2026-ca2e19.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/khan-kluay-2-th-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Doraemon Nobita no Takarajima 2018 โดราเอมอนเดอะมูฟวี่ ตอน เกาะมหาสมบัติของโนบิตะ",
+          "image": "https://play-hd.com/images/movie/sv-Doraemon-Nobita-no-Takarajima-2018-โดราเอมอนเดอะม-ฟว-ตอน-เกา-8b1ce5.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Doraemon-Nobita-and-the-Space-Heroes-2015-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Toy Story 3 ทอย สตอรี่ 3 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Toy-Story-3-Toy-Story-3-2026-a399e0.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Toy-Story-3-2010-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Toy Story 2 ทอย สตอรี่ 2 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Toy-Story-2-Toy-Story-2-2026-29c684.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Toy-Story-2-1999-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Toy Story 1 ทอย สตอรี่ 1 (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Toy-Story-1-Toy-Story-1-2026-58fdf5.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Toy-Story-1995-TH-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "High Flying Bird สุดเพดานฟ้า",
+          "image": "https://play-hd.com/images/movie/sv-High-Flying-Bird-ส-ดเพดานฟ-า-2026-96eb15.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/High-Flying-Bird-2019-EN-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Revenge Girl รักต้องแค้น",
+          "image": "https://play-hd.com/images/movie/sv-Revenge-girl-2026-21e13f.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/Revenge_Girl_2017_jp_1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Spy Next Door วิ่งโขยงฟัด (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-The-Spy-Next-Door-ว-งโขยงฟ-ด-The-Spy-Next-Door-ว-งโขยงฟ-ด-As-84550b.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/the-spy-next-door-th-en-1080p.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Snowstorm (2024) พากย์ไทย HD",
+          "image": "https://play-hd.com/images/movie/sv-Snowstorm-2024-d3c328.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/Snowstorm2024.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Angry Scalper (2021) พากย์ไทย HD",
+          "image": "https://play-hd.com/images/movie/sv-Angry-Scalper-2021-10d50d.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/AngryScalper2021.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Huang Feihong The Black Yamen (2025) พากย์ไทย HD",
+          "image": "https://play-hd.com/images/movie/sv-Huang-Feihong-The-Black-Yamen-2025-d622fc.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/HuangFeihongTheBlackYamen2025.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Poison Ivy (1996) ภาค 2 พากย์ไทย HD (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Poison-Ivy-1996-ภาค-2-a9bb66.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/PoisonIvy2Lily1996.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Peen Kleaw (2025) ปีนเกลียว พากย์ไทย HD",
+          "image": "https://play-hd.com/images/movie/sv-Peen-Kleaw-2025-ป-นเกล-ยว-004d29.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/PeenKleaw2025.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Pressure (2026) พากย์ไทย HD",
+          "image": "https://play-hd.com/images/movie/sv-Pressure-2026-4bfe16.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/Pressure2026.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The King s Warden (2026) ดันจง ราชันย์นักโทษแห่งชองนยองโพ พากย์ไทย HD (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-The-King-s-Warden-2026-ด-นจง-ราช-นย-น-กโทษแห-งชองนยองโพ-da2e15.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/TheKingsWarden2026.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "My Crazy Feminist Girlfriend (2026) เมื่อแฟนผมเป็นสาวเฟมินิสต์ พากย์ไทย HD",
+          "image": "https://play-hd.com/images/movie/sv-My-Crazy-Feminist-Girlfriend-2026-เม-อแฟนผมเป-นสาวเฟม-น-สต-ae487e.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/MyCrazyFeministGirlfriend2026.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Gallerist (2026) ศพนี้มีราคา พากย์ไทย HD",
+          "image": "https://play-hd.com/images/movie/sv-the-gallerist-2026-d4754c.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/vod/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Secrets (2026) ความลับ พากย์ไทย HD (ซับไทย)",
+          "image": "https://play-hd.com/images/movie/sv-Secrets-2026-ความล-บ-9f57db.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/Secrets2026.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Unholy Night (2026) พากย์ไทย HD",
+          "image": "https://play-hd.com/images/movie/sv-unholy-night-2026-723f0f.webp",
+          "url": "https://server4.kaibannpongmungtai.top/lenhd.com/vod/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
           "name": "The Innkeepers โรงแรมหลอนซ่อนวิญญาณเฮี้ยน",
           "image": "https://play-hd.com/images/movie/sv-The-Innkeepers-โรงแรมหลอนซ-อนว-ญญาณเฮ-ยน-Inter-Movie-fdadee.webp",
           "url": "https://server4.kaibannpongmungtai.top/lenhd.com/2-ssd/movie/store-15/The-Innkeepers-2011-TH-1080p.mp4/playlist.m3u8",
@@ -7971,6 +9141,222 @@
           "name": "Nakee 3 Garuda and Naga (2026) นาคี 3 ครุฑา นาคี",
           "image": "https://play-hd.com/images/movie/sv-Nakee-3-Garuda-and-Naga-2026-นาค-3-คร-ฑา-นาค-Romance-88e050.webp",
           "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/Nakee.3.Garuda.And.Naga.2026.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        }
+      ]
+    },
+    {
+      "name": "Play-HD ซีรี่ย์ - Dexter Resurrections Season 2 (2025) พากย์ไทย HD",
+      "image": "https://play-hd.com/images/movie/sv-Dexter-Resurrections-Season-2-2025-5e63c0.webp",
+      "stations": [
+        {
+          "name": "Dexter Resurrections Season 2 (2025) พากย์ไทย HD - EP.01",
+          "image": "https://play-hd.com/images/movie/sv-Dexter-Resurrections-Season-2-2025-5e63c0.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DexterResurrectionS02E01.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Dexter Resurrections Season 2 (2025) พากย์ไทย HD - EP.02",
+          "image": "https://play-hd.com/images/movie/sv-Dexter-Resurrections-Season-2-2025-5e63c0.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DexterResurrectionS02E02.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Dexter Resurrections Season 2 (2025) พากย์ไทย HD - EP.03",
+          "image": "https://play-hd.com/images/movie/sv-Dexter-Resurrections-Season-2-2025-5e63c0.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DexterResurrectionS02E03.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Dexter Resurrections Season 2 (2025) พากย์ไทย HD - EP.04",
+          "image": "https://play-hd.com/images/movie/sv-Dexter-Resurrections-Season-2-2025-5e63c0.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DexterResurrectionS02E04.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Dexter Resurrections Season 2 (2025) พากย์ไทย HD - EP.05",
+          "image": "https://play-hd.com/images/movie/sv-Dexter-Resurrections-Season-2-2025-5e63c0.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DexterResurrectionS02E05.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Dexter Resurrections Season 2 (2025) พากย์ไทย HD - EP.06",
+          "image": "https://play-hd.com/images/movie/sv-Dexter-Resurrections-Season-2-2025-5e63c0.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DexterResurrectionS02E06.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        }
+      ]
+    },
+    {
+      "name": "Play-HD ซีรี่ย์ - The Devils Hour Season 3 (2026) ลางมรณะ 3 พากย์ไทย HD",
+      "image": "https://play-hd.com/images/movie/sv-The-Devils-Hour-Season-3-2026-ลางมรณะ-3-7e5247.webp",
+      "stations": [
+        {
+          "name": "The Devils Hour Season 3 (2026) ลางมรณะ 3 พากย์ไทย HD - EP.01",
+          "image": "https://play-hd.com/images/movie/sv-The-Devils-Hour-Season-3-2026-ลางมรณะ-3-7e5247.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DevilsHourS03E01.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Devils Hour Season 3 (2026) ลางมรณะ 3 พากย์ไทย HD - EP.02",
+          "image": "https://play-hd.com/images/movie/sv-The-Devils-Hour-Season-3-2026-ลางมรณะ-3-7e5247.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DevilsHourS03E02.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Devils Hour Season 3 (2026) ลางมรณะ 3 พากย์ไทย HD - EP.03",
+          "image": "https://play-hd.com/images/movie/sv-The-Devils-Hour-Season-3-2026-ลางมรณะ-3-7e5247.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DevilsHourS03E03.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Devils Hour Season 3 (2026) ลางมรณะ 3 พากย์ไทย HD - EP.04",
+          "image": "https://play-hd.com/images/movie/sv-The-Devils-Hour-Season-3-2026-ลางมรณะ-3-7e5247.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DevilsHourS03E04.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Devils Hour Season 3 (2026) ลางมรณะ 3 พากย์ไทย HD - EP.05",
+          "image": "https://play-hd.com/images/movie/sv-The-Devils-Hour-Season-3-2026-ลางมรณะ-3-7e5247.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DevilsHourS03E05.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        }
+      ]
+    },
+    {
+      "name": "Play-HD ซีรี่ย์ - The December Breeze (2026) ในสายลมเดือนธันวา พากย์ไทย HD",
+      "image": "https://play-hd.com/images/movie/sv-The-December-Breeze-2026-ในสายลมเด-อนธ-นวา-870895.webp",
+      "stations": [
+        {
+          "name": "The December Breeze (2026) ในสายลมเดือนธันวา พากย์ไทย HD - EP.01",
+          "image": "https://play-hd.com/images/movie/sv-The-December-Breeze-2026-ในสายลมเด-อนธ-นวา-870895.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DecemberBreezeS01E01.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The December Breeze (2026) ในสายลมเดือนธันวา พากย์ไทย HD - EP.02",
+          "image": "https://play-hd.com/images/movie/sv-The-December-Breeze-2026-ในสายลมเด-อนธ-นวา-870895.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DecemberBreezeS01E02.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The December Breeze (2026) ในสายลมเดือนธันวา พากย์ไทย HD - EP.03",
+          "image": "https://play-hd.com/images/movie/sv-The-December-Breeze-2026-ในสายลมเด-อนธ-นวา-870895.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DecemberBreezeS01E03.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The December Breeze (2026) ในสายลมเดือนธันวา พากย์ไทย HD - EP.04",
+          "image": "https://play-hd.com/images/movie/sv-The-December-Breeze-2026-ในสายลมเด-อนธ-นวา-870895.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DecemberBreezeS01E04.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The December Breeze (2026) ในสายลมเดือนธันวา พากย์ไทย HD - EP.05",
+          "image": "https://play-hd.com/images/movie/sv-The-December-Breeze-2026-ในสายลมเด-อนธ-นวา-870895.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DecemberBreezeS01E05.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The December Breeze (2026) ในสายลมเดือนธันวา พากย์ไทย HD - EP.06",
+          "image": "https://play-hd.com/images/movie/sv-The-December-Breeze-2026-ในสายลมเด-อนธ-นวา-870895.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DecemberBreezeS01E06.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The December Breeze (2026) ในสายลมเดือนธันวา พากย์ไทย HD - EP.07",
+          "image": "https://play-hd.com/images/movie/sv-The-December-Breeze-2026-ในสายลมเด-อนธ-นวา-870895.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DecemberBreezeS01E07.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The December Breeze (2026) ในสายลมเดือนธันวา พากย์ไทย HD - EP.08",
+          "image": "https://play-hd.com/images/movie/sv-The-December-Breeze-2026-ในสายลมเด-อนธ-นวา-870895.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/DecemberBreezeS01E08.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        }
+      ]
+    },
+    {
+      "name": "Play-HD ซีรี่ย์ - The Good Boss (2026) เจ้านายแสนดี พากย์ไทย HD",
+      "image": "https://play-hd.com/images/movie/sv-The-Good-Boss-2026-เจ-านายแสนด-b451f3.webp",
+      "stations": [
+        {
+          "name": "The Good Boss (2026) เจ้านายแสนดี พากย์ไทย HD - EP.01",
+          "image": "https://play-hd.com/images/movie/sv-The-Good-Boss-2026-เจ-านายแสนด-b451f3.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/Thegoodbosss01e01.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Good Boss (2026) เจ้านายแสนดี พากย์ไทย HD - EP.02",
+          "image": "https://play-hd.com/images/movie/sv-The-Good-Boss-2026-เจ-านายแสนด-b451f3.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/Thegoodbosss01e02.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Good Boss (2026) เจ้านายแสนดี พากย์ไทย HD - EP.03",
+          "image": "https://play-hd.com/images/movie/sv-The-Good-Boss-2026-เจ-านายแสนด-b451f3.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/Thegoodbosss01e03.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Good Boss (2026) เจ้านายแสนดี พากย์ไทย HD - EP.04",
+          "image": "https://play-hd.com/images/movie/sv-The-Good-Boss-2026-เจ-านายแสนด-b451f3.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/Thegoodbosss01e04.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Good Boss (2026) เจ้านายแสนดี พากย์ไทย HD - EP.05",
+          "image": "https://play-hd.com/images/movie/sv-The-Good-Boss-2026-เจ-านายแสนด-b451f3.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/Thegoodbosss01e05.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "The Good Boss (2026) เจ้านายแสนดี พากย์ไทย HD - EP.06",
+          "image": "https://play-hd.com/images/movie/sv-The-Good-Boss-2026-เจ-านายแสนด-b451f3.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/Thegoodbosss01e06.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        }
+      ]
+    },
+    {
+      "name": "Play-HD ซีรี่ย์ - Pride and Prejudice 1 (2026) สาวทรงเสน่ห์ ซีซัน 1 พากย์ไทย HD",
+      "image": "https://play-hd.com/images/movie/sv-Pride-and-Prejudice-1-2026-สาวทรงเสน-ห-ซ-ซ-น-1-8b73a9.webp",
+      "stations": [
+        {
+          "name": "Pride and Prejudice 1 (2026) สาวทรงเสน่ห์ ซีซัน 1 พากย์ไทย HD - EP.01",
+          "image": "https://play-hd.com/images/movie/sv-Pride-and-Prejudice-1-2026-สาวทรงเสน-ห-ซ-ซ-น-1-8b73a9.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/PrideAndPrejudiceS01E01.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Pride and Prejudice 1 (2026) สาวทรงเสน่ห์ ซีซัน 1 พากย์ไทย HD - EP.02",
+          "image": "https://play-hd.com/images/movie/sv-Pride-and-Prejudice-1-2026-สาวทรงเสน-ห-ซ-ซ-น-1-8b73a9.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/PrideAndPrejudiceS01E02.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Pride and Prejudice 1 (2026) สาวทรงเสน่ห์ ซีซัน 1 พากย์ไทย HD - EP.03",
+          "image": "https://play-hd.com/images/movie/sv-Pride-and-Prejudice-1-2026-สาวทรงเสน-ห-ซ-ซ-น-1-8b73a9.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/PrideAndPrejudiceS01E03.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Pride and Prejudice 1 (2026) สาวทรงเสน่ห์ ซีซัน 1 พากย์ไทย HD - EP.04",
+          "image": "https://play-hd.com/images/movie/sv-Pride-and-Prejudice-1-2026-สาวทรงเสน-ห-ซ-ซ-น-1-8b73a9.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/PrideAndPrejudiceS01E04.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Pride and Prejudice 1 (2026) สาวทรงเสน่ห์ ซีซัน 1 พากย์ไทย HD - EP.05",
+          "image": "https://play-hd.com/images/movie/sv-Pride-and-Prejudice-1-2026-สาวทรงเสน-ห-ซ-ซ-น-1-8b73a9.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/PrideAndPrejudiceS01E05.mp4/playlist.m3u8",
+          "referer": "https://play-hd.com/"
+        },
+        {
+          "name": "Pride and Prejudice 1 (2026) สาวทรงเสน่ห์ ซีซัน 1 พากย์ไทย HD - EP.06",
+          "image": "https://play-hd.com/images/movie/sv-Pride-and-Prejudice-1-2026-สาวทรงเสน-ห-ซ-ซ-น-1-8b73a9.webp",
+          "url": "https://server3.kaibannpongmungtai.top/lenhd.com/4-ssd/movie/store-2000/PrideAndPrejudiceS01E06.mp4/playlist.m3u8",
           "referer": "https://play-hd.com/"
         }
       ]
