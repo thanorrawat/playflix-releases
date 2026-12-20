@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1797768731878,
+  "generatedAt": 1797787290693,
   "entries": 50000,
   "sources": [
     {
@@ -12,7 +12,7 @@
     }
   ],
   "unreadable": {
-    "count": 842,
+    "count": 843,
     "folders": [
       {
         "name": "New.M1(moviesdoofree)",
@@ -109,6 +109,10 @@
       {
         "name": "Predator Badlands (2025) พรีเดเตอร์ แดนเถื่อน ซูม",
         "url": "https:\/\/watch.asiaplayer.cc\/m3u8\/4\/dba84d00c3a33df9f3bfb902940249ca\/master.txt?s=1&cache=1"
+      },
+      {
+        "name": "ALL ENTERTRAINMENT 1",
+        "url": "https:\/\/drive.google.com\/uc?export=download&id=10Iq7rcSByGdJKM8eaN4xZaTHvX1EGI6k"
       },
       {
         "name": "ALL ENTERTRAINMENT 2",
@@ -809,24 +813,20 @@
       {
         "name": "ลึกลับซ่อนเงื่อน",
         "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/dooseries4k_ลึกลับซ่อนเงื่อน.w3u"
-      },
-      {
-        "name": "ระทึกขวัญ",
-        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/dooseries4k_ระทึกขวัญ.w3u"
       }
     ]
   },
-  "playable": 21718,
-  "folders": 2479,
+  "playable": 21807,
+  "folders": 2445,
   "rows": 11,
   "files": {
     "home.json": {
-      "bytes": 181475,
-      "sha256": "f67feb1e7f460d57430b9207ea12ad099f0dca79371c2ac4d95821503f1aa6a6"
+      "bytes": 181366,
+      "sha256": "cbb8b7d4310e0c48b777518dfaca7b171ca21e4b7d4405d55791d343f5652ed6"
     },
     "index.tsv.gz": {
-      "bytes": 3631193,
-      "sha256": "f57e36577ff17fa45f4eee2e3fdbb0564d7dedb4ac885d55b412cb1818d567fc"
+      "bytes": 3616459,
+      "sha256": "511baac0fc4eb6f53fedc746c1a5481704f98bb6c8c39fda5f95879db044badc"
     }
   }
 }
