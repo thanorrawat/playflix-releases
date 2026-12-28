@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1798437882500,
+  "generatedAt": 1798475048160,
   "entries": 50000,
   "sources": [
     {
@@ -12,7 +12,7 @@
     }
   ],
   "unreadable": {
-    "count": 858,
+    "count": 832,
     "folders": [
       {
         "name": "New.M1(moviesdoofree)",
@@ -75,28 +75,12 @@
         "url": "https:\/\/dl.dropboxusercontent.com\/scl\/fi\/d4z8fj9vy5gqkjpgpn79p\/luxDu_dOFREE.txt?rlkey=60ex9yrum3z8j1fbyn2ucegzq&st=md3maze7&dl=0"
       },
       {
-        "name": "2022-1966",
-        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/tongha-movie_2022-1966.w3u"
-      },
-      {
         "name": "หนังเอเชีย",
         "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/tongha-movie_26-หนังเอเชีย.w3u"
       },
       {
         "name": "หนังเอเชีย",
         "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/tongha-movie_29-หนังเอเชีย.w3u"
-      },
-      {
-        "name": "หนังชนโรง",
-        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/tongha-movie_1-new-movie.w3u"
-      },
-      {
-        "name": "ซีรี่ย์",
-        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/tongha-movie_13-Series.w3u"
-      },
-      {
-        "name": "iQiY",
-        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/tongha-movie_21-iQiY.w3u"
       },
       {
         "name": "จักรวาล Conjuring",
@@ -113,30 +97,6 @@
       {
         "name": "จักรวาล Marvel",
         "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/tongha-movie_18-จักรวาล_Marvel.w3u"
-      },
-      {
-        "name": "ตลก",
-        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/tongha-movie_6-comedy.w3u"
-      },
-      {
-        "name": "กีฬา",
-        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/tongha-movie_15-sports.w3u"
-      },
-      {
-        "name": "เน็ตฟิก Netflix",
-        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/de88_netflix.w3u"
-      },
-      {
-        "name": "หนังดราม่า Drama",
-        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/de88_drama-movie.w3u"
-      },
-      {
-        "name": "หนังตลก Comedy",
-        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/de88_comedy-movie.w3u"
-      },
-      {
-        "name": "Home",
-        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/037hdmovie_.w3u"
       },
       {
         "name": "037hdmovie หนังใหม่ 2024",
@@ -359,10 +319,6 @@
         "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/123-hd_the-movie-เดอะมูฟวี่.w3u"
       },
       {
-        "name": "หน้า Home",
-        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/9nunghd_.w3u"
-      },
-      {
         "name": "หนังใหม่",
         "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/9nunghd_หนังใหม่.w3u"
       },
@@ -373,10 +329,6 @@
       {
         "name": "หนังใหม่ 2023",
         "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/9nunghd_หนังใหม่-2023.w3u"
-      },
-      {
-        "name": "ดูหนัง 2023",
-        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/9nunghd_2023.w3u"
       },
       {
         "name": "ดูหนัง 2022",
@@ -425,10 +377,6 @@
       {
         "name": "ซีรี่ย์ฝรั่ง",
         "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/9nunghd_ซีรีย์ฝรั่ง.w3u"
-      },
-      {
-        "name": "Netflix",
-        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/9nunghd_netflix.w3u"
       },
       {
         "name": "แอคชั่น Action",
@@ -501,10 +449,6 @@
       {
         "name": "กีฬา Sports",
         "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/9nunghd_กีฬา-sports.w3u"
-      },
-      {
-        "name": "TOP IMDb",
-        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/seriesday_top-imdb.w3u"
       },
       {
         "name": "ซีรี่ย์ใหม่ 2023",
@@ -759,10 +703,6 @@
         "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/tvallseries_ซีรีย์สารคดี.w3u"
       },
       {
-        "name": "Home",
-        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/dooseries4k_.w3u"
-      },
-      {
         "name": "ดูซีรีย์ออนไลน์",
         "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/dooseries4k_ดูซีรีย์ออนไลน์.w3u"
       },
@@ -813,20 +753,80 @@
       {
         "name": "สงคราม",
         "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/dooseries4k_สงคราม.w3u"
+      },
+      {
+        "name": "แฟนตาซี",
+        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/dooseries4k_แฟนตาซี.w3u"
+      },
+      {
+        "name": "โรแมนติก",
+        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/dooseries4k_โรแมนติก.w3u"
+      },
+      {
+        "name": "แอคชั่น",
+        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/dooseries4k_แอคชั่น.w3u"
+      },
+      {
+        "name": "ลึกลับซ่อนเงื่อน",
+        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/dooseries4k_ลึกลับซ่อนเงื่อน.w3u"
+      },
+      {
+        "name": "ระทึกขวัญ",
+        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/dooseries4k_ระทึกขวัญ.w3u"
+      },
+      {
+        "name": "วิทยาศาสตร์",
+        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/dooseries4k_วิทยาศาสตร์.w3u"
+      },
+      {
+        "name": "อาชญากรรม",
+        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/dooseries4k_อาชญากรรม.w3u"
+      },
+      {
+        "name": "ซีรีย์หนังสั้น",
+        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/dooseries4k_ซีรีย์หนังสั้น.w3u"
+      },
+      {
+        "name": "ละคร",
+        "url": "https:\/\/drive.google.com\/uc?id=1-9Se0u6C5DXSiNwyErNhh1bgGxSIU_HX"
+      },
+      {
+        "name": "ละคร สำรอง",
+        "url": "https:\/\/br14.short.gy\/Watchlakorn_ละคร.w3u"
+      },
+      {
+        "name": "ละคร สำรอง",
+        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/Watchlakorn_ละคร.w3u"
+      },
+      {
+        "name": "ซิทคอม",
+        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/Watchlakorn_ซิทคอม.w3u"
+      },
+      {
+        "name": "เรียลลิตี้",
+        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/Watchlakorn_เรียลลิตี้.w3u"
+      },
+      {
+        "name": "ละครเก่า",
+        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/Watchlakorn_ละครเก่า.w3u"
+      },
+      {
+        "name": "กีฬา",
+        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/Watchlakorn_กีฬา.w3u"
       }
     ]
   },
-  "playable": 20128,
+  "playable": 20921,
   "folders": 2472,
   "rows": 11,
   "files": {
     "home.json": {
-      "bytes": 179086,
-      "sha256": "6953a8a6b9d5e7e5ba37bad71c8dfea61ac2bbcc6c45d71471e0637249688f75"
+      "bytes": 180642,
+      "sha256": "9835dd99bce6f7aef84179d2c855f8c66bcf23a5b9aa9780f9844e8c8f16439e"
     },
     "index.tsv.gz": {
-      "bytes": 3480148,
-      "sha256": "53a461c8361f094ad99d8996501a8b562f09c68525b905ec6516c3016711af86"
+      "bytes": 3545787,
+      "sha256": "b45798558244ab6d9ab960d8e39911d84d01e365370b807672f9e16bf7a78fcf"
     }
   }
 }
