@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1798557144487,
+  "generatedAt": 1798587785366,
   "entries": 50000,
   "sources": [
     {
@@ -97,10 +97,6 @@
       {
         "name": "จักรวาล Marvel",
         "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/tongha-movie_18-จักรวาล_Marvel.w3u"
-      },
-      {
-        "name": "หนังตลก Comedy",
-        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/de88_comedy-movie.w3u"
       },
       {
         "name": "037hdmovie หนังใหม่ 2024",
@@ -813,6 +809,10 @@
       {
         "name": "ละครเก่า",
         "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/Watchlakorn_ละครเก่า.w3u"
+      },
+      {
+        "name": "กีฬา",
+        "url": "https:\/\/raw.githubusercontent.com\/provides1\/new\/refs\/heads\/main\/Watchlakorn_กีฬา.w3u"
       }
     ]
   },
@@ -822,11 +822,11 @@
   "files": {
     "home.json": {
       "bytes": 180642,
-      "sha256": "77835624b989ccb44891c7e4d83286cea1fdf80b5a00874e2b8310f65bdd6a02"
+      "sha256": "b7c68b61d4320f942becd51d361665084d358afc3cba6acabd402c0dcb751b48"
     },
     "index.tsv.gz": {
-      "bytes": 3545875,
-      "sha256": "ed29c3911fe819359726784fdbc53d7a4d048d7d798eec7daa939f3dbb8f137c"
+      "bytes": 3545869,
+      "sha256": "4ad90197aa3897d8f849fdcd7a62a01d251883349764c563e60fbb9852ce512d"
     }
   }
 }
